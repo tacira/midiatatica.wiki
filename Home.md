@@ -1,5 +1,3 @@
- ## Header 1
-
-midiatatica wiki ## 
+ ## midiatatica wiki ## 
 
 isso que vamos construindo

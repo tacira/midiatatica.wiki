@@ -1,1 +1,3 @@
-Welcome to the midiatatica wiki!
+teste de wiki
+
+midiatatica wiki
